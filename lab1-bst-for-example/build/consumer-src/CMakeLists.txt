@@ -1,5 +1,0 @@
-cmake_minimum_required(VERSION 3.24)
-project(consumer LANGUAGES CXX)
-add_subdirectory(../.. tree_lab_build)
-add_executable(consumer main.cpp extra.cpp)
-target_link_libraries(consumer PRIVATE tree_lab)

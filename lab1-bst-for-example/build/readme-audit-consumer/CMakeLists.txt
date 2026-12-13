@@ -1,5 +1,0 @@
-cmake_minimum_required(VERSION 3.24)
-project(readme_audit LANGUAGES CXX)
-add_subdirectory("/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2" tree_lab)
-add_executable(my_application main.cpp)
-target_link_libraries(my_application PRIVATE tree_lab)

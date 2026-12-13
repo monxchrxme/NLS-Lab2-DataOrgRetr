@@ -1,7 +1,0 @@
-n,order,repeat,seed,operation,operations,seconds,status,max_n,repeats,sorted_max,memory_mib,max_seconds,compiler,build
-10000,random,0,42,insert,10000,0.000620584,ok,10000,1,10000,512,5,"Clang 21.0.0 (clang-2100.3.34.2)",release
-10000,random,0,42,find,10000,0.000611333,ok,10000,1,10000,512,5,"Clang 21.0.0 (clang-2100.3.34.2)",release
-10000,random,0,42,erase,10000,0.000573583,ok,10000,1,10000,512,5,"Clang 21.0.0 (clang-2100.3.34.2)",release
-10000,sorted,0,42,insert,10000,0.075248375,ok,10000,1,10000,512,5,"Clang 21.0.0 (clang-2100.3.34.2)",release
-10000,sorted,0,42,find,10000,0.091407167,ok,10000,1,10000,512,5,"Clang 21.0.0 (clang-2100.3.34.2)",release
-10000,sorted,0,42,erase,10000,0.05047075,ok,10000,1,10000,512,5,"Clang 21.0.0 (clang-2100.3.34.2)",release

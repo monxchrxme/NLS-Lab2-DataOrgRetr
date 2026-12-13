@@ -1,8 +1,0 @@
-In file included from <stdin>:1:
-include/tree_lab/search_tree.hpp:32:19: error: static assertion failed due to requirement 'std::is_nothrow_swappable_v<UnsafeCompare>': SearchTree requires Compare to be nothrow swappable
-   32 |     static_assert(std::is_nothrow_swappable_v<Compare>,
-      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<stdin>:6:32: note: in instantiation of template class 'SearchTree<int, UnsafeCompare>' requested here
-    6 | SearchTree<int, UnsafeCompare> tree;
-      |                                ^
-1 error generated.

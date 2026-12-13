@@ -14,7 +14,6 @@ requires requires(Sequence& values, std::size_t index) {
 }
 void sift_down(Sequence& values, std::size_t root, std::size_t count, const Compare& compare) {
     assert(count <= static_cast<std::size_t>(values.size()));
-    // Test for a child before calculating its index, including for very large heaps
     while (root < count / 2) {
         auto child = 2 * root + 1;
         

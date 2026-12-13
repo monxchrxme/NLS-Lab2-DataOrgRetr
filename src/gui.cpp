@@ -17,6 +17,8 @@
 #include <stdexcept>
 #include <string>
 #include <optional>
+#include <string>
+#include <utility>
 
 struct GuiState {
     ProductCatalog catalog;

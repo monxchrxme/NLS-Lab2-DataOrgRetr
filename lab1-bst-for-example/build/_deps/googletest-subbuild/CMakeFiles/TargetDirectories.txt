@@ -1,3 +1,0 @@
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

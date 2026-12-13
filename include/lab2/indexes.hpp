@@ -46,6 +46,7 @@ public:
 
         return positions ? positions->get() : Positions{};
     }
+
     [[nodiscard]] Positions range(const Key& low, const Key& high) const {
         const auto& compare = tree_.key_comp();
         assert(!compare(high, low));
@@ -66,12 +67,17 @@ public:
     }
     void clear() noexcept { tree_.clear(); }
     std::size_t unique_keys() const noexcept { return tree_.size(); }
+    
     [[nodiscard]] std::optional<std::size_t> height() const {
         if (tree_.empty()) 
             return std::nullopt;
 
         std::size_t maximum = 0;
-        tree_.for_each_node([&](const auto&, std::size_t depth, TreeBranch) { maximum = std::max(maximum, depth); });
+        tree_.for_each_node(
+            [&](const auto&, std::size_t depth, TreeBranch) { 
+                maximum = std::max(maximum, depth); 
+            }
+        );
 
         return maximum;
     }

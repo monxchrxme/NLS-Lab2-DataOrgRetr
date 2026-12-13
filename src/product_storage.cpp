@@ -29,7 +29,7 @@ SerializationResult<DynamicArray<Product>> read_products(std::istream& input) {
 
 SerializationResult<void> write_products(std::ostream& output, const DynamicArray<Product>& products) {
     if (products.size() > max_stored_products) return std::unexpected(SerializationErrors::invalid_value);
-    // A local stream keeps caller locale and formatting flags untouched.
+    // A local stream keeps caller locale and formatting flags untouched
     std::ostringstream header;
     header.imbue(std::locale::classic());
     header << "PRODUCTS1\n" << products.size() << '\n';
@@ -76,7 +76,7 @@ SerializationResult<void> save_products(const std::filesystem::path& path, const
     for (int attempt = 0; attempt < 16; ++attempt) {
         auto candidate = path;
         candidate += ".tmp-" + std::to_string(random());
-        // C++23 exclusive creation: never truncate a preexisting file, including a symlink.
+        // C++23 exclusive creation: never truncate a preexisting file, including a symlink
         output.open(candidate, std::ios::binary | std::ios::out | std::ios::noreplace);
         if (output) { temporary.path.swap(candidate); break; }
         if (!std::filesystem::exists(candidate, error) || error)

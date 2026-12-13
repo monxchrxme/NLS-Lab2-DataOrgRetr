@@ -1,10 +1,14 @@
 #include <lab2/heap_sort.hpp>
 #include "lab2/product_catalog.hpp"
+#include "lab2/indexes.hpp"
 
 #include <algorithm>
 #include <chrono>
 #include <limits>
 #include <random>
+#include <string>
+#include <utility>
+#include <variant>
 
 std::optional<CatalogError> SearchQuery::validate() const {
     if (kind != SearchKind::exact && kind != SearchKind::range) return CatalogErrors::invalid_query;

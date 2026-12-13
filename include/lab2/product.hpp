@@ -37,7 +37,7 @@ class Product {
         return std::nullopt;
     }
 public:
-    Product() = default; // Technical empty state for DynamicArray slots, not a valid catalog entry.
+    Product() = default; // Technical empty state for DynamicArray slots, not a valid catalog entry
     [[nodiscard]] static std::expected<Product, ProductError> create(int id, std::string name, int price, int quantity) {
         if (auto error = validate(id, name, price, quantity)) return std::unexpected(*error);
         return Product(id, std::move(name), price, quantity);

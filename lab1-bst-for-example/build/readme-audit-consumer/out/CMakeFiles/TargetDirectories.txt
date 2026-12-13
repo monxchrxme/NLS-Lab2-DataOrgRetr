@@ -1,5 +1,0 @@
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/readme-audit-consumer/out/CMakeFiles/my_application.dir
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/readme-audit-consumer/out/CMakeFiles/edit_cache.dir
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/readme-audit-consumer/out/CMakeFiles/rebuild_cache.dir
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/readme-audit-consumer/out/tree_lab/CMakeFiles/edit_cache.dir
-/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/readme-audit-consumer/out/tree_lab/CMakeFiles/rebuild_cache.dir
