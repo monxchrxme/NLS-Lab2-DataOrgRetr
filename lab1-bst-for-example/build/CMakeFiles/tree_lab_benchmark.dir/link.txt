@@ -1,0 +1,1 @@
+/usr/bin/clang++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/tree_lab_benchmark.dir/benchmarks/benchmark.cpp.o -o tree_lab_benchmark

@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build",
+  "command": "/usr/bin/clang++  -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/include -g -std=c++23 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/tree_lab_demo.dir/examples/main.cpp.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/examples/main.cpp",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/examples/main.cpp",
+  "output": "CMakeFiles/tree_lab_demo.dir/examples/main.cpp.o"
+},
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build",
+  "command": "/usr/bin/clang++  -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/include -g -std=c++23 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/tree_lab_benchmark.dir/benchmarks/benchmark.cpp.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/benchmarks/benchmark.cpp",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/benchmarks/benchmark.cpp",
+  "output": "CMakeFiles/tree_lab_benchmark.dir/benchmarks/benchmark.cpp.o"
+},
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build",
+  "command": "/usr/bin/clang++  -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest -g -std=c++23 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/tree_lab_tests.dir/tests/tree_test.cpp.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/tests/tree_test.cpp",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/tests/tree_test.cpp",
+  "output": "CMakeFiles/tree_lab_tests.dir/tests/tree_test.cpp.o"
+},
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build",
+  "command": "/usr/bin/clang++  -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest -g -std=c++23 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/tree_lab_tests.dir/tests/set_test.cpp.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/tests/set_test.cpp",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/tests/set_test.cpp",
+  "output": "CMakeFiles/tree_lab_tests.dir/tests/set_test.cpp.o"
+},
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build",
+  "command": "/usr/bin/clang++  -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest -g -std=c++23 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/tree_lab_tests.dir/tests/containers_test.cpp.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/tests/containers_test.cpp",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/tests/containers_test.cpp",
+  "output": "CMakeFiles/tree_lab_tests.dir/tests/containers_test.cpp.o"
+},
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/clang++  -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/include -I/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest -g -std=c++17 -arch arm64  -DGTEST_HAS_PTHREAD=1   -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/clang++  -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/include -isystem /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest -g -std=c++17 -arch arm64  -DGTEST_HAS_PTHREAD=1   -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]

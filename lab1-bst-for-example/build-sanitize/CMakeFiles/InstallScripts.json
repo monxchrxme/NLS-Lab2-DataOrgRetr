@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build-sanitize/cmake_install.cmake",
+		"/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build-sanitize/_deps/googletest-build/cmake_install.cmake",
+		"/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build-sanitize/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

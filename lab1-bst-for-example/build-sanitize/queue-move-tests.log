@@ -1,0 +1,111 @@
+Test project /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build-sanitize
+      Start  1: Tree.EmptyAndUniqueKeys
+ 1/53 Test  #1: Tree.EmptyAndUniqueKeys ..............................................   Passed    0.02 sec
+      Start  2: Tree.AllSixTraversals
+ 2/53 Test  #2: Tree.AllSixTraversals ................................................   Passed    0.02 sec
+      Start  3: Tree.StructuralTraversalEmptyAndSingleton
+ 3/53 Test  #3: Tree.StructuralTraversalEmptyAndSingleton ............................   Passed    0.02 sec
+      Start  4: Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches
+ 4/53 Test  #4: Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches ......   Passed    0.02 sec
+      Start  5: Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions
+ 5/53 Test  #5: Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions .......   Passed    0.02 sec
+      Start  6: Tree.EraseLeafOneChildAndTwoChildren
+ 6/53 Test  #6: Tree.EraseLeafOneChildAndTwoChildren .................................   Passed    0.02 sec
+      Start  7: Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses
+ 7/53 Test  #7: Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses .........   Passed    0.02 sec
+      Start  8: Tree.RandomOperationsMatchStandardSet
+ 8/53 Test  #8: Tree.RandomOperationsMatchStandardSet ................................   Passed    0.03 sec
+      Start  9: Tree.CopyMoveAndSelfAssignment
+ 9/53 Test  #9: Tree.CopyMoveAndSelfAssignment .......................................   Passed    0.02 sec
+      Start 10: Tree.MapWhereAndReduce
+10/53 Test #10: Tree.MapWhereAndReduce ...............................................   Passed    0.02 sec
+      Start 11: Tree.SubtreeRequiresExactValuesAndShape
+11/53 Test #11: Tree.SubtreeRequiresExactValuesAndShape ..............................   Passed    0.02 sec
+      Start 12: Tree.SerializationPreservesShapeAndSupportsChainedStreams
+12/53 Test #12: Tree.SerializationPreservesShapeAndSupportsChainedStreams ............   Passed    0.02 sec
+      Start 13: Tree.RejectsMalformedSerializationAndPreservesDestination
+13/53 Test #13: Tree.RejectsMalformedSerializationAndPreservesDestination ............   Passed    0.02 sec
+      Start 14: Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash
+14/53 Test #14: Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash .................   Passed    0.02 sec
+      Start 15: Tree.DoublesRoundTripExactly
+15/53 Test #15: Tree.DoublesRoundTripExactly .........................................   Passed    0.02 sec
+      Start 16: Tree.ComplexNumbersWithCustomComparator
+16/53 Test #16: Tree.ComplexNumbersWithCustomComparator ..............................   Passed    0.02 sec
+      Start 17: Tree.StudentCodecAndExactSubtreeComparison
+17/53 Test #17: Tree.StudentCodecAndExactSubtreeComparison ...........................   Passed    0.02 sec
+      Start 18: Tree.StatefulComparatorSurvivesAllFactories
+18/53 Test #18: Tree.StatefulComparatorSurvivesAllFactories ..........................   Passed    0.02 sec
+      Start 19: Tree.ParentPairsAcceptArbitraryOrder
+19/53 Test #19: Tree.ParentPairsAcceptArbitraryOrder .................................   Passed    0.02 sec
+      Start 20: Tree.ParentPairsRejectEveryInvalidGraph
+20/53 Test #20: Tree.ParentPairsRejectEveryInvalidGraph ..............................   Passed    0.02 sec
+      Start 21: Tree.FailedCopiesAndCallbacksPreserveSources
+21/53 Test #21: Tree.FailedCopiesAndCallbacksPreserveSources .........................   Passed    0.02 sec
+      Start 22: Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput
+22/53 Test #22: Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput ...............   Passed    0.02 sec
+      Start 23: Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing
+23/53 Test #23: Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing .................   Passed    1.10 sec
+      Start 24: Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive
+24/53 Test #24: Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive ...................   Passed    0.02 sec
+      Start 25: Tree.MovePreservesElementIdentityAndComparatorForReuse
+25/53 Test #25: Tree.MovePreservesElementIdentityAndComparatorForReuse ...............   Passed    0.02 sec
+      Start 26: Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure
+26/53 Test #26: Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure .....   Passed    0.02 sec
+      Start 27: Tree.TypedParentPairsAcceptContiguousInputsAndBracedList
+27/53 Test #27: Tree.TypedParentPairsAcceptContiguousInputsAndBracedList .............   Passed    0.02 sec
+      Start 28: Set.BasicOperationsAndValueSemantics
+28/53 Test #28: Set.BasicOperationsAndValueSemantics .................................   Passed    0.02 sec
+      Start 29: Set.AlgebraAndCompoundOperators
+29/53 Test #29: Set.AlgebraAndCompoundOperators ......................................   Passed    0.02 sec
+      Start 30: Set.InclusionEqualityAndEmptySets
+30/53 Test #30: Set.InclusionEqualityAndEmptySets ....................................   Passed    0.02 sec
+      Start 31: Set.MapWhereReduce
+31/53 Test #31: Set.MapWhereReduce ...................................................   Passed    0.02 sec
+      Start 32: Set.SerializationAndStreamsPreserveStructure
+32/53 Test #32: Set.SerializationAndStreamsPreserveStructure .........................   Passed    0.02 sec
+      Start 33: Set.InvalidInputDoesNotChangeExistingSet
+33/53 Test #33: Set.InvalidInputDoesNotChangeExistingSet .............................   Passed    0.02 sec
+      Start 34: Set.StringsDoublesAndStudents
+34/53 Test #34: Set.StringsDoublesAndStudents ........................................   Passed    0.02 sec
+      Start 35: Set.ComplexComparatorAndAlgebra
+35/53 Test #35: Set.ComplexComparatorAndAlgebra ......................................   Passed    0.02 sec
+      Start 36: Set.StatefulComparatorIsPreservedByAlgebraAndInput
+36/53 Test #36: Set.StatefulComparatorIsPreservedByAlgebraAndInput ...................   Passed    0.02 sec
+      Start 37: Set.RandomAlgebraMatchesStandardSets
+37/53 Test #37: Set.RandomAlgebraMatchesStandardSets .................................   Passed    0.04 sec
+      Start 38: DynamicArray.GrowthAccessAndSelfReferencingAppend
+38/53 Test #38: DynamicArray.GrowthAccessAndSelfReferencingAppend ....................   Passed    0.02 sec
+      Start 39: DynamicArray.CopyMoveAndBufferLifetime
+39/53 Test #39: DynamicArray.CopyMoveAndBufferLifetime ...............................   Passed    0.02 sec
+      Start 40: DynamicArray.InitialCapacityAndExplicitAssignments
+40/53 Test #40: DynamicArray.InitialCapacityAndExplicitAssignments ...................   Passed    0.02 sec
+      Start 41: DynamicArray.PopClearAndShrinkReleaseOwnedResources
+41/53 Test #41: DynamicArray.PopClearAndShrinkReleaseOwnedResources ..................   Passed    0.02 sec
+      Start 42: DynamicArray.StudentPairsRestoreTreeAfterGrowth
+42/53 Test #42: DynamicArray.StudentPairsRestoreTreeAfterGrowth ......................   Passed    0.02 sec
+      Start 43: DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow
+43/53 Test #43: DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow .......   Passed    0.02 sec
+      Start 44: DynamicArray.MoveGrowthAndFailedCopyAssignment
+44/53 Test #44: DynamicArray.MoveGrowthAndFailedCopyAssignment .......................   Passed    0.02 sec
+      Start 45: DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable
+45/53 Test #45: DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable ...   Passed    0.02 sec
+      Start 46: DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying
+46/53 Test #46: DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying ..........   Passed    0.02 sec
+      Start 47: Stack.LargeLifoCopyAndMove
+47/53 Test #47: Stack.LargeLifoCopyAndMove ...........................................   Passed    0.03 sec
+      Start 48: Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder
+48/53 Test #48: Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder .......................   Passed    0.02 sec
+      Start 49: Queue.InitialCapacityAndMoveGrowth
+49/53 Test #49: Queue.InitialCapacityAndMoveGrowth ...................................   Passed    0.02 sec
+      Start 50: Queue.WrappedPopAndClearReleaseOwnedResources
+50/53 Test #50: Queue.WrappedPopAndClearReleaseOwnedResources ........................   Passed    0.02 sec
+      Start 51: Queue.CopyAssignmentFailureAndSelfAssignment
+51/53 Test #51: Queue.CopyAssignmentFailureAndSelfAssignment .........................   Passed    0.02 sec
+      Start 52: Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying
+52/53 Test #52: Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying .................   Passed    0.02 sec
+      Start 53: Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable
+53/53 Test #53: Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable ..........   Passed    0.02 sec
+
+100% tests passed out of 53
+
+Total Test time (real) =   2.06 sec

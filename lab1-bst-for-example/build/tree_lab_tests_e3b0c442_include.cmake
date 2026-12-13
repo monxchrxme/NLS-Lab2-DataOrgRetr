@@ -1,0 +1,5 @@
+if(EXISTS "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests_e3b0c442_tests.cmake")
+  include("/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests_e3b0c442_tests.cmake")
+else()
+  add_test(tree_lab_tests_NOT_BUILT tree_lab_tests_NOT_BUILT)
+endif()

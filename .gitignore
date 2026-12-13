@@ -1,0 +1,8 @@
+/build*/
+/results/
+/.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+imgui.ini
+/.venv/

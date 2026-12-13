@@ -1,0 +1,1947 @@
+Start testing: Dec 06 17:19 MSK
+----------------------------------------------------------
+1/72 Testing: Tree.EmptyAndUniqueKeys
+1/72 Test: Tree.EmptyAndUniqueKeys
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.EmptyAndUniqueKeys" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.EmptyAndUniqueKeys" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.EmptyAndUniqueKeys
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.EmptyAndUniqueKeys
+[       OK ] Tree.EmptyAndUniqueKeys (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.EmptyAndUniqueKeys" end time: Dec 06 17:19 MSK
+"Tree.EmptyAndUniqueKeys" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/72 Testing: Tree.AllSixDepthFirstTraversals
+2/72 Test: Tree.AllSixDepthFirstTraversals
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.AllSixDepthFirstTraversals" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.AllSixDepthFirstTraversals" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.AllSixDepthFirstTraversals
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.AllSixDepthFirstTraversals
+[       OK ] Tree.AllSixDepthFirstTraversals (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.AllSixDepthFirstTraversals" end time: Dec 06 17:19 MSK
+"Tree.AllSixDepthFirstTraversals" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/72 Testing: Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight
+3/72 Test: Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight
+[       OK ] Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight" end time: Dec 06 17:19 MSK
+"Tree.BreadthFirstTraversalVisitsEachLevelFromLeftToRight" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/72 Testing: Tree.BeginAndEndVisitInComparatorOrder
+4/72 Test: Tree.BeginAndEndVisitInComparatorOrder
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.BeginAndEndVisitInComparatorOrder" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.BeginAndEndVisitInComparatorOrder" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.BeginAndEndVisitInComparatorOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.BeginAndEndVisitInComparatorOrder
+[       OK ] Tree.BeginAndEndVisitInComparatorOrder (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.BeginAndEndVisitInComparatorOrder" end time: Dec 06 17:19 MSK
+"Tree.BeginAndEndVisitInComparatorOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/72 Testing: Tree.ValuesSupportsAllTraversalOrders
+5/72 Test: Tree.ValuesSupportsAllTraversalOrders
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.ValuesSupportsAllTraversalOrders" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.ValuesSupportsAllTraversalOrders" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.ValuesSupportsAllTraversalOrders
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.ValuesSupportsAllTraversalOrders
+[       OK ] Tree.ValuesSupportsAllTraversalOrders (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.ValuesSupportsAllTraversalOrders" end time: Dec 06 17:19 MSK
+"Tree.ValuesSupportsAllTraversalOrders" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/72 Testing: Tree.TraversalIteratorCopiesAdvanceIndependently
+6/72 Test: Tree.TraversalIteratorCopiesAdvanceIndependently
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.TraversalIteratorCopiesAdvanceIndependently" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.TraversalIteratorCopiesAdvanceIndependently" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.TraversalIteratorCopiesAdvanceIndependently
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.TraversalIteratorCopiesAdvanceIndependently
+[       OK ] Tree.TraversalIteratorCopiesAdvanceIndependently (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.TraversalIteratorCopiesAdvanceIndependently" end time: Dec 06 17:19 MSK
+"Tree.TraversalIteratorCopiesAdvanceIndependently" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/72 Testing: Tree.StructuralTraversalEmptyAndSingleton
+7/72 Test: Tree.StructuralTraversalEmptyAndSingleton
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StructuralTraversalEmptyAndSingleton" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StructuralTraversalEmptyAndSingleton" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StructuralTraversalEmptyAndSingleton
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StructuralTraversalEmptyAndSingleton
+[       OK ] Tree.StructuralTraversalEmptyAndSingleton (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StructuralTraversalEmptyAndSingleton" end time: Dec 06 17:19 MSK
+"Tree.StructuralTraversalEmptyAndSingleton" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/72 Testing: Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches
+8/72 Test: Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches
+[       OK ] Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches" end time: Dec 06 17:19 MSK
+"Tree.StructuralTraversalReportsPreorderDepthAndPhysicalBranches" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/72 Testing: Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions
+9/72 Test: Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions
+[       OK ] Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions" end time: Dec 06 17:19 MSK
+"Tree.StructuralTraversalSupportsUserTypesAndCallbackExceptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/72 Testing: Tree.EraseLeafOneChildAndTwoChildren
+10/72 Test: Tree.EraseLeafOneChildAndTwoChildren
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.EraseLeafOneChildAndTwoChildren" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.EraseLeafOneChildAndTwoChildren" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.EraseLeafOneChildAndTwoChildren
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.EraseLeafOneChildAndTwoChildren
+[       OK ] Tree.EraseLeafOneChildAndTwoChildren (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.EraseLeafOneChildAndTwoChildren" end time: Dec 06 17:19 MSK
+"Tree.EraseLeafOneChildAndTwoChildren" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/72 Testing: Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses
+11/72 Test: Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses
+[       OK ] Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses" end time: Dec 06 17:19 MSK
+"Tree.EraseDeepSuccessorWithRightChildPreservesOtherAddresses" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/72 Testing: Tree.RandomOperationsMatchStandardSet
+12/72 Test: Tree.RandomOperationsMatchStandardSet
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.RandomOperationsMatchStandardSet" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.RandomOperationsMatchStandardSet" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.RandomOperationsMatchStandardSet
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.RandomOperationsMatchStandardSet
+[       OK ] Tree.RandomOperationsMatchStandardSet (5 ms)
+[----------] 1 test from Tree (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.RandomOperationsMatchStandardSet" end time: Dec 06 17:19 MSK
+"Tree.RandomOperationsMatchStandardSet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/72 Testing: Tree.CopyMoveAndSelfAssignment
+13/72 Test: Tree.CopyMoveAndSelfAssignment
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.CopyMoveAndSelfAssignment" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.CopyMoveAndSelfAssignment" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.CopyMoveAndSelfAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.CopyMoveAndSelfAssignment
+[       OK ] Tree.CopyMoveAndSelfAssignment (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.CopyMoveAndSelfAssignment" end time: Dec 06 17:19 MSK
+"Tree.CopyMoveAndSelfAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/72 Testing: Tree.MapWhereAndReduce
+14/72 Test: Tree.MapWhereAndReduce
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.MapWhereAndReduce" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.MapWhereAndReduce" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.MapWhereAndReduce
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.MapWhereAndReduce
+[       OK ] Tree.MapWhereAndReduce (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.MapWhereAndReduce" end time: Dec 06 17:19 MSK
+"Tree.MapWhereAndReduce" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/72 Testing: Tree.SubtreeRequiresExactValuesAndShape
+15/72 Test: Tree.SubtreeRequiresExactValuesAndShape
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.SubtreeRequiresExactValuesAndShape" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.SubtreeRequiresExactValuesAndShape" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.SubtreeRequiresExactValuesAndShape
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.SubtreeRequiresExactValuesAndShape
+[       OK ] Tree.SubtreeRequiresExactValuesAndShape (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.SubtreeRequiresExactValuesAndShape" end time: Dec 06 17:19 MSK
+"Tree.SubtreeRequiresExactValuesAndShape" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/72 Testing: Tree.SerializationPreservesShapeAndSupportsChainedStreams
+16/72 Test: Tree.SerializationPreservesShapeAndSupportsChainedStreams
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.SerializationPreservesShapeAndSupportsChainedStreams" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.SerializationPreservesShapeAndSupportsChainedStreams" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.SerializationPreservesShapeAndSupportsChainedStreams
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.SerializationPreservesShapeAndSupportsChainedStreams
+[       OK ] Tree.SerializationPreservesShapeAndSupportsChainedStreams (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.SerializationPreservesShapeAndSupportsChainedStreams" end time: Dec 06 17:19 MSK
+"Tree.SerializationPreservesShapeAndSupportsChainedStreams" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/72 Testing: Tree.RejectsMalformedSerializationAndPreservesDestination
+17/72 Test: Tree.RejectsMalformedSerializationAndPreservesDestination
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.RejectsMalformedSerializationAndPreservesDestination" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.RejectsMalformedSerializationAndPreservesDestination" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.RejectsMalformedSerializationAndPreservesDestination
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.RejectsMalformedSerializationAndPreservesDestination
+[       OK ] Tree.RejectsMalformedSerializationAndPreservesDestination (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.RejectsMalformedSerializationAndPreservesDestination" end time: Dec 06 17:19 MSK
+"Tree.RejectsMalformedSerializationAndPreservesDestination" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/72 Testing: Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash
+18/72 Test: Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash
+[       OK ] Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash" end time: Dec 06 17:19 MSK
+"Tree.StringsEscapeQuotesBackslashesWhitespaceAndHash" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/72 Testing: Tree.DoublesRoundTripExactly
+19/72 Test: Tree.DoublesRoundTripExactly
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.DoublesRoundTripExactly" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.DoublesRoundTripExactly" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.DoublesRoundTripExactly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.DoublesRoundTripExactly
+[       OK ] Tree.DoublesRoundTripExactly (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.DoublesRoundTripExactly" end time: Dec 06 17:19 MSK
+"Tree.DoublesRoundTripExactly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/72 Testing: Tree.ComplexNumbersWithCustomComparator
+20/72 Test: Tree.ComplexNumbersWithCustomComparator
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.ComplexNumbersWithCustomComparator" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.ComplexNumbersWithCustomComparator" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.ComplexNumbersWithCustomComparator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.ComplexNumbersWithCustomComparator
+[       OK ] Tree.ComplexNumbersWithCustomComparator (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.ComplexNumbersWithCustomComparator" end time: Dec 06 17:19 MSK
+"Tree.ComplexNumbersWithCustomComparator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/72 Testing: Tree.StudentCodecAndExactSubtreeComparison
+21/72 Test: Tree.StudentCodecAndExactSubtreeComparison
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StudentCodecAndExactSubtreeComparison" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StudentCodecAndExactSubtreeComparison" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StudentCodecAndExactSubtreeComparison
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StudentCodecAndExactSubtreeComparison
+[       OK ] Tree.StudentCodecAndExactSubtreeComparison (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StudentCodecAndExactSubtreeComparison" end time: Dec 06 17:19 MSK
+"Tree.StudentCodecAndExactSubtreeComparison" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/72 Testing: Tree.OrdinaryTreeSupportsEveryLegacyValueType
+22/72 Test: Tree.OrdinaryTreeSupportsEveryLegacyValueType
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.OrdinaryTreeSupportsEveryLegacyValueType" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.OrdinaryTreeSupportsEveryLegacyValueType" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.OrdinaryTreeSupportsEveryLegacyValueType
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.OrdinaryTreeSupportsEveryLegacyValueType
+[       OK ] Tree.OrdinaryTreeSupportsEveryLegacyValueType (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.OrdinaryTreeSupportsEveryLegacyValueType" end time: Dec 06 17:19 MSK
+"Tree.OrdinaryTreeSupportsEveryLegacyValueType" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/72 Testing: Tree.StatefulComparatorSurvivesAllFactories
+23/72 Test: Tree.StatefulComparatorSurvivesAllFactories
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StatefulComparatorSurvivesAllFactories" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StatefulComparatorSurvivesAllFactories" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StatefulComparatorSurvivesAllFactories
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StatefulComparatorSurvivesAllFactories
+[       OK ] Tree.StatefulComparatorSurvivesAllFactories (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StatefulComparatorSurvivesAllFactories" end time: Dec 06 17:19 MSK
+"Tree.StatefulComparatorSurvivesAllFactories" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/72 Testing: Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues
+24/72 Test: Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues
+[       OK ] Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues" end time: Dec 06 17:19 MSK
+"Tree.EraseTransplantsSuccessorsWithoutCopyingOrAssigningValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/72 Testing: Tree.EraseUsesPhysicalSuccessorWithDescendingComparator
+25/72 Test: Tree.EraseUsesPhysicalSuccessorWithDescendingComparator
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.EraseUsesPhysicalSuccessorWithDescendingComparator" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.EraseUsesPhysicalSuccessorWithDescendingComparator" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.EraseUsesPhysicalSuccessorWithDescendingComparator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.EraseUsesPhysicalSuccessorWithDescendingComparator
+[       OK ] Tree.EraseUsesPhysicalSuccessorWithDescendingComparator (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.EraseUsesPhysicalSuccessorWithDescendingComparator" end time: Dec 06 17:19 MSK
+"Tree.EraseUsesPhysicalSuccessorWithDescendingComparator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/72 Testing: Tree.FailedCopiesAndCallbacksPreserveSources
+26/72 Test: Tree.FailedCopiesAndCallbacksPreserveSources
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.FailedCopiesAndCallbacksPreserveSources" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.FailedCopiesAndCallbacksPreserveSources" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.FailedCopiesAndCallbacksPreserveSources
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.FailedCopiesAndCallbacksPreserveSources
+[       OK ] Tree.FailedCopiesAndCallbacksPreserveSources (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.FailedCopiesAndCallbacksPreserveSources" end time: Dec 06 17:19 MSK
+"Tree.FailedCopiesAndCallbacksPreserveSources" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/72 Testing: Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput
+27/72 Test: Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput
+[       OK ] Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput" end time: Dec 06 17:19 MSK
+"Tree.ThrowingComparatorDoesNotDetachNodesOrCommitInput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/72 Testing: Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing
+28/72 Test: Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing
+[       OK ] Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing (502 ms)
+[----------] 1 test from Tree (502 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (502 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.51 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing" end time: Dec 06 17:19 MSK
+"Tree.DeepTreesUseNoRecursiveDestructionCopyOrParsing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/72 Testing: Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive
+29/72 Test: Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive
+[       OK ] Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive" end time: Dec 06 17:19 MSK
+"Tree.SearchAndTraversalDoNotKeepRemovedValuesAlive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/72 Testing: Tree.MovePreservesElementIdentityAndComparatorForReuse
+30/72 Test: Tree.MovePreservesElementIdentityAndComparatorForReuse
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.MovePreservesElementIdentityAndComparatorForReuse" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.MovePreservesElementIdentityAndComparatorForReuse" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.MovePreservesElementIdentityAndComparatorForReuse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.MovePreservesElementIdentityAndComparatorForReuse
+[       OK ] Tree.MovePreservesElementIdentityAndComparatorForReuse (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.MovePreservesElementIdentityAndComparatorForReuse" end time: Dec 06 17:19 MSK
+"Tree.MovePreservesElementIdentityAndComparatorForReuse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/72 Testing: Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure
+31/72 Test: Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure
+[       OK ] Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure" end time: Dec 06 17:19 MSK
+"Tree.ExplicitAssignmentsPreserveBothTreesOnComparatorCopyFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/72 Testing: Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator
+32/72 Test: Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator
+[       OK ] Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator" end time: Dec 06 17:19 MSK
+"Tree.TreeAssignmentDoesNotMoveOrAssignTheStoredComparator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/72 Testing: Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap
+33/72 Test: Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap
+[       OK ] Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap" end time: Dec 06 17:19 MSK
+"Tree.SwapExchangesNodesAndOrderingWithNothrowComparatorSwap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/72 Testing: Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure
+34/72 Test: Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure
+[       OK ] Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure" end time: Dec 06 17:19 MSK
+"Tree.ByValueNodeConstructorKeepsTreeUnchangedOnMoveFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/72 Testing: Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators
+35/72 Test: Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators
+[       OK ] Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators" end time: Dec 06 17:19 MSK
+"Tree.ComparatorIsAnInstancePropertyAndSupportsKeysWithoutOperators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/72 Testing: Tree.KeyValueLookupOnlyAllowsEditingPayload
+36/72 Test: Tree.KeyValueLookupOnlyAllowsEditingPayload
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.KeyValueLookupOnlyAllowsEditingPayload" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.KeyValueLookupOnlyAllowsEditingPayload" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.KeyValueLookupOnlyAllowsEditingPayload
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.KeyValueLookupOnlyAllowsEditingPayload
+[       OK ] Tree.KeyValueLookupOnlyAllowsEditingPayload (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.KeyValueLookupOnlyAllowsEditingPayload" end time: Dec 06 17:19 MSK
+"Tree.KeyValueLookupOnlyAllowsEditingPayload" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/72 Testing: Tree.KeyAndPayloadCanHaveTheSameType
+37/72 Test: Tree.KeyAndPayloadCanHaveTheSameType
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.KeyAndPayloadCanHaveTheSameType" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.KeyAndPayloadCanHaveTheSameType" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.KeyAndPayloadCanHaveTheSameType
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.KeyAndPayloadCanHaveTheSameType
+[       OK ] Tree.KeyAndPayloadCanHaveTheSameType (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.KeyAndPayloadCanHaveTheSameType" end time: Dec 06 17:19 MSK
+"Tree.KeyAndPayloadCanHaveTheSameType" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/72 Testing: Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys
+38/72 Test: Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys
+[       OK ] Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys" end time: Dec 06 17:19 MSK
+"Tree.NonComparableAndMoveOnlyPayloadsNeedOnlyKeys" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/72 Testing: Tree.KeyValueTraversalsRetainEntryAndCursorSemantics
+39/72 Test: Tree.KeyValueTraversalsRetainEntryAndCursorSemantics
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.KeyValueTraversalsRetainEntryAndCursorSemantics" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.KeyValueTraversalsRetainEntryAndCursorSemantics" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.KeyValueTraversalsRetainEntryAndCursorSemantics
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.KeyValueTraversalsRetainEntryAndCursorSemantics
+[       OK ] Tree.KeyValueTraversalsRetainEntryAndCursorSemantics (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.KeyValueTraversalsRetainEntryAndCursorSemantics" end time: Dec 06 17:19 MSK
+"Tree.KeyValueTraversalsRetainEntryAndCursorSemantics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/72 Testing: Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries
+40/72 Test: Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries
+[       OK ] Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries" end time: Dec 06 17:19 MSK
+"Tree.KeyValueTransformsAndSubtreesPreserveComparatorAndWholeEntries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/72 Testing: Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord
+41/72 Test: Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord
+[       OK ] Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord" end time: Dec 06 17:19 MSK
+"Tree.KeyValueFormatPreservesStructureAndReadsOneStreamRecord" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/72 Testing: Tree.SerializationReportsStreamFailureAndFailedEncoding
+42/72 Test: Tree.SerializationReportsStreamFailureAndFailedEncoding
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.SerializationReportsStreamFailureAndFailedEncoding" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.SerializationReportsStreamFailureAndFailedEncoding" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.SerializationReportsStreamFailureAndFailedEncoding
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.SerializationReportsStreamFailureAndFailedEncoding
+[       OK ] Tree.SerializationReportsStreamFailureAndFailedEncoding (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.SerializationReportsStreamFailureAndFailedEncoding" end time: Dec 06 17:19 MSK
+"Tree.SerializationReportsStreamFailureAndFailedEncoding" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/72 Testing: Tree.StudentFactoryAndKeyValueCodecReportErrors
+43/72 Test: Tree.StudentFactoryAndKeyValueCodecReportErrors
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Tree.StudentFactoryAndKeyValueCodecReportErrors" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Tree.StudentFactoryAndKeyValueCodecReportErrors" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tree.StudentFactoryAndKeyValueCodecReportErrors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tree
+[ RUN      ] Tree.StudentFactoryAndKeyValueCodecReportErrors
+[       OK ] Tree.StudentFactoryAndKeyValueCodecReportErrors (0 ms)
+[----------] 1 test from Tree (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tree.StudentFactoryAndKeyValueCodecReportErrors" end time: Dec 06 17:19 MSK
+"Tree.StudentFactoryAndKeyValueCodecReportErrors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/72 Testing: Set.BasicOperationsAndValueSemantics
+44/72 Test: Set.BasicOperationsAndValueSemantics
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.BasicOperationsAndValueSemantics" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.BasicOperationsAndValueSemantics" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.BasicOperationsAndValueSemantics
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.BasicOperationsAndValueSemantics
+[       OK ] Set.BasicOperationsAndValueSemantics (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.BasicOperationsAndValueSemantics" end time: Dec 06 17:19 MSK
+"Set.BasicOperationsAndValueSemantics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/72 Testing: Set.IteratorsUseTreeTraversalOrders
+45/72 Test: Set.IteratorsUseTreeTraversalOrders
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.IteratorsUseTreeTraversalOrders" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.IteratorsUseTreeTraversalOrders" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.IteratorsUseTreeTraversalOrders
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.IteratorsUseTreeTraversalOrders
+[       OK ] Set.IteratorsUseTreeTraversalOrders (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.IteratorsUseTreeTraversalOrders" end time: Dec 06 17:19 MSK
+"Set.IteratorsUseTreeTraversalOrders" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/72 Testing: Set.AlgebraAndCompoundOperators
+46/72 Test: Set.AlgebraAndCompoundOperators
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.AlgebraAndCompoundOperators" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.AlgebraAndCompoundOperators" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.AlgebraAndCompoundOperators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.AlgebraAndCompoundOperators
+[       OK ] Set.AlgebraAndCompoundOperators (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.AlgebraAndCompoundOperators" end time: Dec 06 17:19 MSK
+"Set.AlgebraAndCompoundOperators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/72 Testing: Set.InclusionEqualityAndEmptySets
+47/72 Test: Set.InclusionEqualityAndEmptySets
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.InclusionEqualityAndEmptySets" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.InclusionEqualityAndEmptySets" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.InclusionEqualityAndEmptySets
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.InclusionEqualityAndEmptySets
+[       OK ] Set.InclusionEqualityAndEmptySets (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.InclusionEqualityAndEmptySets" end time: Dec 06 17:19 MSK
+"Set.InclusionEqualityAndEmptySets" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/72 Testing: Set.MapWhereReduce
+48/72 Test: Set.MapWhereReduce
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.MapWhereReduce" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.MapWhereReduce" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.MapWhereReduce
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.MapWhereReduce
+[       OK ] Set.MapWhereReduce (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.MapWhereReduce" end time: Dec 06 17:19 MSK
+"Set.MapWhereReduce" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/72 Testing: Set.SerializationAndStreamsPreserveStructure
+49/72 Test: Set.SerializationAndStreamsPreserveStructure
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.SerializationAndStreamsPreserveStructure" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.SerializationAndStreamsPreserveStructure" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.SerializationAndStreamsPreserveStructure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.SerializationAndStreamsPreserveStructure
+[       OK ] Set.SerializationAndStreamsPreserveStructure (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.SerializationAndStreamsPreserveStructure" end time: Dec 06 17:19 MSK
+"Set.SerializationAndStreamsPreserveStructure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/72 Testing: Set.InvalidInputDoesNotChangeExistingSet
+50/72 Test: Set.InvalidInputDoesNotChangeExistingSet
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.InvalidInputDoesNotChangeExistingSet" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.InvalidInputDoesNotChangeExistingSet" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.InvalidInputDoesNotChangeExistingSet
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.InvalidInputDoesNotChangeExistingSet
+[       OK ] Set.InvalidInputDoesNotChangeExistingSet (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.InvalidInputDoesNotChangeExistingSet" end time: Dec 06 17:19 MSK
+"Set.InvalidInputDoesNotChangeExistingSet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/72 Testing: Set.StringsDoublesAndStudents
+51/72 Test: Set.StringsDoublesAndStudents
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.StringsDoublesAndStudents" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.StringsDoublesAndStudents" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.StringsDoublesAndStudents
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.StringsDoublesAndStudents
+[       OK ] Set.StringsDoublesAndStudents (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.StringsDoublesAndStudents" end time: Dec 06 17:19 MSK
+"Set.StringsDoublesAndStudents" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/72 Testing: Set.ComplexComparatorAndAlgebra
+52/72 Test: Set.ComplexComparatorAndAlgebra
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.ComplexComparatorAndAlgebra" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.ComplexComparatorAndAlgebra" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.ComplexComparatorAndAlgebra
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.ComplexComparatorAndAlgebra
+[       OK ] Set.ComplexComparatorAndAlgebra (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.ComplexComparatorAndAlgebra" end time: Dec 06 17:19 MSK
+"Set.ComplexComparatorAndAlgebra" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/72 Testing: Set.SwapExchangesComparatorAndContents
+53/72 Test: Set.SwapExchangesComparatorAndContents
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.SwapExchangesComparatorAndContents" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.SwapExchangesComparatorAndContents" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.SwapExchangesComparatorAndContents
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.SwapExchangesComparatorAndContents
+[       OK ] Set.SwapExchangesComparatorAndContents (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.SwapExchangesComparatorAndContents" end time: Dec 06 17:19 MSK
+"Set.SwapExchangesComparatorAndContents" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/72 Testing: Set.StatefulComparatorIsPreservedByAlgebraAndInput
+54/72 Test: Set.StatefulComparatorIsPreservedByAlgebraAndInput
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.StatefulComparatorIsPreservedByAlgebraAndInput" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.StatefulComparatorIsPreservedByAlgebraAndInput" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.StatefulComparatorIsPreservedByAlgebraAndInput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.StatefulComparatorIsPreservedByAlgebraAndInput
+[       OK ] Set.StatefulComparatorIsPreservedByAlgebraAndInput (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.StatefulComparatorIsPreservedByAlgebraAndInput" end time: Dec 06 17:19 MSK
+"Set.StatefulComparatorIsPreservedByAlgebraAndInput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/72 Testing: Set.RandomAlgebraMatchesStandardSets
+55/72 Test: Set.RandomAlgebraMatchesStandardSets
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.RandomAlgebraMatchesStandardSets" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.RandomAlgebraMatchesStandardSets" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.RandomAlgebraMatchesStandardSets
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.RandomAlgebraMatchesStandardSets
+[       OK ] Set.RandomAlgebraMatchesStandardSets (11 ms)
+[----------] 1 test from Set (11 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (11 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Set.RandomAlgebraMatchesStandardSets" end time: Dec 06 17:19 MSK
+"Set.RandomAlgebraMatchesStandardSets" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/72 Testing: Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys
+56/72 Test: Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Set
+[ RUN      ] Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys
+[       OK ] Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys (0 ms)
+[----------] 1 test from Set (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys" end time: Dec 06 17:19 MSK
+"Set.AlgebraAllowsOppositeSortDirectionsForEquivalentKeys" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/72 Testing: DynamicArray.GrowthAccessAndSelfReferencingAppend
+57/72 Test: DynamicArray.GrowthAccessAndSelfReferencingAppend
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.GrowthAccessAndSelfReferencingAppend" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.GrowthAccessAndSelfReferencingAppend" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.GrowthAccessAndSelfReferencingAppend
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.GrowthAccessAndSelfReferencingAppend
+[       OK ] DynamicArray.GrowthAccessAndSelfReferencingAppend (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.GrowthAccessAndSelfReferencingAppend" end time: Dec 06 17:19 MSK
+"DynamicArray.GrowthAccessAndSelfReferencingAppend" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/72 Testing: DynamicArray.CopyMoveAndBufferLifetime
+58/72 Test: DynamicArray.CopyMoveAndBufferLifetime
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.CopyMoveAndBufferLifetime" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.CopyMoveAndBufferLifetime" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.CopyMoveAndBufferLifetime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.CopyMoveAndBufferLifetime
+[       OK ] DynamicArray.CopyMoveAndBufferLifetime (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.CopyMoveAndBufferLifetime" end time: Dec 06 17:19 MSK
+"DynamicArray.CopyMoveAndBufferLifetime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/72 Testing: DynamicArray.InitialCapacityAndExplicitAssignments
+59/72 Test: DynamicArray.InitialCapacityAndExplicitAssignments
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.InitialCapacityAndExplicitAssignments" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.InitialCapacityAndExplicitAssignments" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.InitialCapacityAndExplicitAssignments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.InitialCapacityAndExplicitAssignments
+[       OK ] DynamicArray.InitialCapacityAndExplicitAssignments (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.InitialCapacityAndExplicitAssignments" end time: Dec 06 17:19 MSK
+"DynamicArray.InitialCapacityAndExplicitAssignments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/72 Testing: DynamicArray.PopClearAndShrinkReleaseOwnedResources
+60/72 Test: DynamicArray.PopClearAndShrinkReleaseOwnedResources
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.PopClearAndShrinkReleaseOwnedResources" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.PopClearAndShrinkReleaseOwnedResources" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.PopClearAndShrinkReleaseOwnedResources
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.PopClearAndShrinkReleaseOwnedResources
+[       OK ] DynamicArray.PopClearAndShrinkReleaseOwnedResources (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.PopClearAndShrinkReleaseOwnedResources" end time: Dec 06 17:19 MSK
+"DynamicArray.PopClearAndShrinkReleaseOwnedResources" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/72 Testing: DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow
+61/72 Test: DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow
+[       OK ] DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow" end time: Dec 06 17:19 MSK
+"DynamicArray.SupportsOverAlignedElementsAndRejectsSizeOverflow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/72 Testing: DynamicArray.MoveGrowthAndFailedCopyAssignment
+62/72 Test: DynamicArray.MoveGrowthAndFailedCopyAssignment
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.MoveGrowthAndFailedCopyAssignment" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.MoveGrowthAndFailedCopyAssignment" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.MoveGrowthAndFailedCopyAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.MoveGrowthAndFailedCopyAssignment
+[       OK ] DynamicArray.MoveGrowthAndFailedCopyAssignment (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.MoveGrowthAndFailedCopyAssignment" end time: Dec 06 17:19 MSK
+"DynamicArray.MoveGrowthAndFailedCopyAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/72 Testing: DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable
+63/72 Test: DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable
+[       OK ] DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable" end time: Dec 06 17:19 MSK
+"DynamicArray.ThrowingMoveOnlyElementsRemainDestructibleAndReusable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/72 Testing: DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying
+64/72 Test: DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DynamicArray
+[ RUN      ] DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying
+[       OK ] DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying (0 ms)
+[----------] 1 test from DynamicArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying" end time: Dec 06 17:19 MSK
+"DynamicArray.ThrowingMoveAssignmentDoesNotFallBackToCopying" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/72 Testing: Stack.LargeLifoCopyAndMove
+65/72 Test: Stack.LargeLifoCopyAndMove
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Stack.LargeLifoCopyAndMove" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Stack.LargeLifoCopyAndMove" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Stack.LargeLifoCopyAndMove
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Stack
+[ RUN      ] Stack.LargeLifoCopyAndMove
+[       OK ] Stack.LargeLifoCopyAndMove (2 ms)
+[----------] 1 test from Stack (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Stack.LargeLifoCopyAndMove" end time: Dec 06 17:19 MSK
+"Stack.LargeLifoCopyAndMove" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/72 Testing: Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder
+66/72 Test: Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Queue
+[ RUN      ] Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder
+[       OK ] Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder (0 ms)
+[----------] 1 test from Queue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder" end time: Dec 06 17:19 MSK
+"Queue.WrappedGrowthCopyAndMoveKeepLogicalOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/72 Testing: Queue.InitialCapacityAndMoveGrowth
+67/72 Test: Queue.InitialCapacityAndMoveGrowth
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Queue.InitialCapacityAndMoveGrowth" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Queue.InitialCapacityAndMoveGrowth" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Queue.InitialCapacityAndMoveGrowth
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Queue
+[ RUN      ] Queue.InitialCapacityAndMoveGrowth
+[       OK ] Queue.InitialCapacityAndMoveGrowth (0 ms)
+[----------] 1 test from Queue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Queue.InitialCapacityAndMoveGrowth" end time: Dec 06 17:19 MSK
+"Queue.InitialCapacityAndMoveGrowth" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/72 Testing: Queue.WrappedPopAndClearReleaseOwnedResources
+68/72 Test: Queue.WrappedPopAndClearReleaseOwnedResources
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Queue.WrappedPopAndClearReleaseOwnedResources" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Queue.WrappedPopAndClearReleaseOwnedResources" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Queue.WrappedPopAndClearReleaseOwnedResources
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Queue
+[ RUN      ] Queue.WrappedPopAndClearReleaseOwnedResources
+[       OK ] Queue.WrappedPopAndClearReleaseOwnedResources (0 ms)
+[----------] 1 test from Queue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Queue.WrappedPopAndClearReleaseOwnedResources" end time: Dec 06 17:19 MSK
+"Queue.WrappedPopAndClearReleaseOwnedResources" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/72 Testing: Queue.CopyAssignmentFailureAndSelfAssignment
+69/72 Test: Queue.CopyAssignmentFailureAndSelfAssignment
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Queue.CopyAssignmentFailureAndSelfAssignment" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Queue.CopyAssignmentFailureAndSelfAssignment" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Queue.CopyAssignmentFailureAndSelfAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Queue
+[ RUN      ] Queue.CopyAssignmentFailureAndSelfAssignment
+[       OK ] Queue.CopyAssignmentFailureAndSelfAssignment (0 ms)
+[----------] 1 test from Queue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Queue.CopyAssignmentFailureAndSelfAssignment" end time: Dec 06 17:19 MSK
+"Queue.CopyAssignmentFailureAndSelfAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/72 Testing: Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying
+70/72 Test: Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Queue
+[ RUN      ] Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying
+[       OK ] Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying (0 ms)
+[----------] 1 test from Queue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying" end time: Dec 06 17:19 MSK
+"Queue.ThrowingMoveAssignmentDoesNotFallBackToCopying" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/72 Testing: Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable
+71/72 Test: Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Queue
+[ RUN      ] Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable
+[       OK ] Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable (0 ms)
+[----------] 1 test from Queue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable" end time: Dec 06 17:19 MSK
+"Queue.FailedWrappedGrowthLeavesQueueDestructibleAndReusable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/72 Testing: Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences
+72/72 Test: Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences
+Command: "/Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/tree_lab_tests" "--gtest_filter=Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences" "--gtest_also_run_disabled_tests"
+Directory: /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build
+"Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences" start time: Dec 06 17:19 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/lps/Files/Programming/Study/MEPHI/sem-3/NLS_Lab1_BinarySearchTree_2/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Containers
+[ RUN      ] Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences
+[       OK ] Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences (0 ms)
+[----------] 1 test from Containers (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences" end time: Dec 06 17:19 MSK
+"Containers.CheckedAccessProvidesBorrowedMutableAndConstReferences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 06 17:19 MSK

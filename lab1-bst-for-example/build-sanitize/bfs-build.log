@@ -1,0 +1,12 @@
+[ 16%] Built target gtest
+[ 33%] Building CXX object CMakeFiles/tree_lab_benchmark.dir/benchmarks/benchmark.cpp.o
+[ 33%] Building CXX object CMakeFiles/tree_lab_demo.dir/examples/main.cpp.o
+[ 50%] Built target gtest_main
+[ 58%] Building CXX object CMakeFiles/tree_lab_tests.dir/tests/tree_test.cpp.o
+[ 66%] Linking CXX executable tree_lab_benchmark
+[ 66%] Built target tree_lab_benchmark
+[ 75%] Building CXX object CMakeFiles/tree_lab_tests.dir/tests/set_test.cpp.o
+[ 83%] Linking CXX executable tree_lab_demo
+[ 83%] Built target tree_lab_demo
+[ 91%] Linking CXX executable tree_lab_tests
+[100%] Built target tree_lab_tests
