@@ -3,7 +3,7 @@
 #include "catalog_error.hpp"
 #include <tree_lab/dynamic_array.hpp>
 
-#include <compare>
+#include <compare> // IWYU pragma: keep
 #include <optional>
 #include <string>
 #include <utility>

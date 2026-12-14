@@ -1,15 +1,15 @@
 #pragma once
 
-#include "indexes.hpp"
+#include "indexes.hpp"  // IWYU pragma: keep
 #include "product.hpp"
 #include "search_query.hpp"
 
 #include <cstdint>
 #include <memory>
 #include <optional>
-#include <string>
-#include <utility>
-#include <variant>
+#include <string>       // IWYU pragma: keep
+#include <utility>      // IWYU pragma: keep
+#include <variant>      // IWYU pragma: keep
 
 struct GenerationOptions {
     std::size_t count = 1000;

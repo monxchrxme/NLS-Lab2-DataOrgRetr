@@ -156,7 +156,7 @@ IndexBuildTimes ProductCatalog::rebuild_indexes() {
     const auto finish = std::chrono::steady_clock::now();
     IndexBuildTimes times{std::chrono::duration<double, std::milli>(middle - start).count(),
                           std::chrono::duration<double, std::milli>(finish - middle).count()};
-    indexes_.swap(next); // Commit only after all ten builds succeed.
+    indexes_.swap(next); // Commit only after all ten builds succeed
     stale_ = false;
     build_times_ = times;
     return times;
