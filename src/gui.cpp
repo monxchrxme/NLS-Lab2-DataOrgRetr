@@ -1,4 +1,5 @@
 #include "lab2/experiments.hpp"
+#include "lab2/gui_integer.hpp"
 #include "lab2/product_storage.hpp"
 
 #define GL_SILENCE_DEPRECATION
@@ -6,38 +7,43 @@
 #include <imgui.h>
 #include <imgui_impl_glfw.h>
 #include <imgui_impl_opengl3.h>
+#include <misc/cpp/imgui_stdlib.h>
 
 #include <algorithm>
 #include <chrono>
-#include <climits>
 #include <cstdlib>
 #include <filesystem>
 #include <iostream>
 #include <memory>
+#include <optional>
 #include <stdexcept>
 #include <string>
-#include <optional>
-#include <string>
 #include <utility>
+#include <variant>
+
+constexpr char field_names[] = "ID\0Название\0Цена\0Количество\0Название + цена\0";
 
 struct GuiState {
     ProductCatalog catalog;
-    int id = 1;
+    GuiInteger id{"1", 1};
     char product_name[256] = "Кабель";
-    int price = 100;
-    int quantity = 0;
-    int count = 1000;
-    int min_price = 0;
-    int max_price = 100000;
-    int min_quantity = 0;
-    int max_quantity = 100;
-    int seed = 42;
+    GuiInteger price{"100"};
+    GuiInteger quantity{"0"};
+    GuiInteger count{"1000", 0, 5000};
+    GuiInteger min_price{"0"};
+    GuiInteger max_price{"100000"};
+    GuiInteger min_quantity{"0"};
+    GuiInteger max_quantity{"100"};
+    GuiInteger seed{"42"};
+    int index_field = 0;
+    int index_kind = 0;
+    std::optional<DynamicArray<IndexEntry>> index_rows;
     int field = 2;
     int kind = 0;
     int algorithm = 0;
     char search_name[256] = "Кабель";
-    int low = 100;
-    int high = 1000;
+    GuiInteger low{"100"};
+    GuiInteger high{"1000"};
     bool verify = true;
     bool searched = false;
     std::optional<bool> verified;
@@ -47,31 +53,63 @@ struct GuiState {
     int repetitions = 5;
     DynamicArray<Measurement> comparisons;
     int split_mode = 0;
-    int split_left = 2;
-    int split_right = 3;
+    GuiInteger split_left{"2", 1, 1000};
+    GuiInteger split_right{"3", 1, 1000};
     char storage_path[1024] = LAB2_RESULTS_DIR "/v2/catalog.products";
     char csv_path[1024] = LAB2_RESULTS_DIR "/v2/gui_comparison.csv";
     std::string error;
     std::string notice;
 
+    void clear_feedback() {
+        error.clear();
+        notice.clear();
+    }
+
     void invalidate_results() {
+        clear_feedback();
         result = {};
         searched = false;
         verified.reset();
         comparisons.clear();
     }
+
+    void catalog_changed() {
+        invalidate_results();
+        index_rows.reset();
+    }
 };
 
-void show_products(const ProductCatalog& catalog, const SearchResult* result, float height) {
-    const auto size = result ? result->positions.size() : catalog.size();
+enum class ProductTable { catalog, index, result };
+
+void show_index_key(const QueryValue& key) {
+    if (const auto* number = std::get_if<int>(&key)) ImGui::Text("%d", *number);
+    else if (const auto* name = std::get_if<std::string>(&key)) ImGui::TextUnformatted(name->c_str());
+    else {
+        const auto& composite = std::get<NamePrice>(key);
+        ImGui::Text("%s, %d ₽", composite.name.c_str(), composite.price);
+    }
+}
+
+void show_products(const GuiState& state, ProductTable table) {
+    const bool index = table == ProductTable::index;
+    const bool tree = index && state.index_kind == static_cast<int>(IndexKind::tree);
+    const bool result = table == ProductTable::result;
+    const auto size = index ? state.index_rows->size() : result ? state.result.positions.size() : state.catalog.size();
     if (size == 0) {
-        ImGui::TextDisabled(result ? "Ничего не найдено" : "Каталог пуст. Добавьте или сгенерируйте товары.");
+        ImGui::TextDisabled(index ? "Индекс пуст." : result ? "Ничего не найдено" : "Каталог пуст. Добавьте или сгенерируйте товары.");
         return;
     }
-    if (ImGui::BeginTable(result ? "result_table" : "catalog_table", 4,
+    const auto height = std::max(100.0f, ImGui::GetContentRegionAvail().y - 8);
+    const char* id = index ? "index_table" : result ? "result_table" : "catalog_table";
+    if (ImGui::BeginTable(id, tree ? 7 : index ? 6 : 4,
                          ImGuiTableFlags_RowBg | ImGuiTableFlags_BordersInnerV |
                          ImGuiTableFlags_ScrollY | ImGuiTableFlags_Resizable, ImVec2(0, height))) {
-        ImGui::TableSetupColumn("ID", ImGuiTableColumnFlags_WidthFixed, 80);
+        if (index) {
+            ImGui::TableSetupColumn("Ключ", ImGuiTableColumnFlags_WidthStretch, 1.2f);
+            if (tree) ImGui::TableSetupColumn("В узле", ImGuiTableColumnFlags_WidthFixed, 80);
+            ImGui::TableSetupColumn("Позиция", ImGuiTableColumnFlags_WidthFixed, 90);
+        }
+        ImGui::TableSetupColumn("ID", ImGuiTableColumnFlags_WidthFixed, 110);
         ImGui::TableSetupColumn("Название", ImGuiTableColumnFlags_WidthStretch);
         ImGui::TableSetupColumn("Цена, ₽", ImGuiTableColumnFlags_WidthFixed, 140);
         ImGui::TableSetupColumn("Количество", ImGuiTableColumnFlags_WidthFixed, 130);
@@ -81,9 +119,22 @@ void show_products(const ProductCatalog& catalog, const SearchResult* result, fl
         clipper.Begin(static_cast<int>(size));
         while (clipper.Step()) {
             for (int row = clipper.DisplayStart; row < clipper.DisplayEnd; ++row) {
-                const auto position = result ? result->positions[static_cast<std::size_t>(row)] : static_cast<std::size_t>(row);
-                const auto& product = catalog.products()[position];
+                const auto i = static_cast<std::size_t>(row);
+                auto position = result ? state.result.positions[i] : i;
                 ImGui::TableNextRow();
+                if (index) {
+                    const auto& entry = (*state.index_rows)[i];
+                    position = entry.position;
+                    ImGui::TableNextColumn(); show_index_key(entry.key);
+                    if (ImGui::IsItemHovered()) {
+                        ImGui::BeginTooltip();
+                        show_index_key(entry.key);
+                        ImGui::EndTooltip();
+                    }
+                    if (tree) { ImGui::TableNextColumn(); ImGui::Text("%zu", entry.group_size); }
+                    ImGui::TableNextColumn(); ImGui::Text("%zu", position);
+                }
+                const auto& product = state.catalog.products()[position];
                 ImGui::TableNextColumn(); ImGui::Text("%d", product.id());
                 ImGui::TableNextColumn(); ImGui::TextUnformatted(product.name().c_str());
                 ImGui::TableNextColumn(); ImGui::Text("%d", product.price());
@@ -105,9 +156,44 @@ bool gui_accept(GuiState& state, const std::expected<T, Error>& result, const ch
 
 template <typename Action>
 void gui_action(GuiState& state, Action action) {
-    state.error.clear();
-    state.notice.clear();
+    state.clear_feedback();
     action(); // Expected user failures are checked locally; critical exceptions reach main()
+}
+
+void input_error(const char* message) {
+    ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1, .45f, .45f, 1));
+    ImGui::TextWrapped("%s", message);
+    ImGui::PopStyleColor();
+}
+
+std::optional<int> input_integer(const char* label, GuiInteger& input, bool& changed, float width = 190) {
+    ImGui::PushID(label);
+    const auto button = ImGui::GetFrameHeight();
+    const auto gap = ImGui::GetStyle().ItemInnerSpacing.x;
+    ImGui::SetNextItemWidth(width - 2 * (button + gap));
+    changed |= ImGui::InputText("##number", &input.text, ImGuiInputTextFlags_AutoSelectAll);
+    auto value = input.value();
+    const int step = ImGui::GetIO().KeyCtrl ? 100 : 1;
+    const auto step_button = [&](const char* sign, int delta, int limit) {
+        ImGui::SameLine(0, gap);
+        ImGui::BeginDisabled(!value || *value == limit);
+        if (ImGui::Button(sign, ImVec2(button, button)) && input.step(delta)) {
+            changed = true;
+            value = input.value();
+        }
+        ImGui::EndDisabled();
+    };
+    ImGui::PushItemFlag(ImGuiItemFlags_ButtonRepeat, true);
+    step_button("-", -step, input.minimum);
+    step_button("+", step, input.maximum);
+    ImGui::PopItemFlag();
+    ImGui::PopID();
+    ImGui::SameLine(0, gap);
+    ImGui::TextUnformatted(label);
+    if (!value) {
+        ImGui::TextColored(ImVec4(1, .45f, .45f, 1), "Целое число от %d до %d", input.minimum, input.maximum);
+    }
+    return value;
 }
 
 void catalog_tab(GuiState& state) {
@@ -118,43 +204,54 @@ void catalog_tab(GuiState& state) {
         ImGui::TableNextColumn();
         ImGui::BeginChild("catalog_controls", ImVec2(0, std::max(100.0f, ImGui::GetContentRegionAvail().y - 8)));
         ImGui::SeparatorText("Новый товар");
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("ID", &state.id);
-        ImGui::InputText("Название", state.product_name, sizeof(state.product_name));
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Цена, ₽", &state.price);
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Остаток", &state.quantity);
+        bool changed = false;
+        const auto id = input_integer("ID", state.id, changed);
+        ImGui::SetNextItemWidth(190);
+        changed |= ImGui::InputText("Название", state.product_name, sizeof(state.product_name));
+        if (!state.product_name[0]) input_error("Введите название товара.");
+        const auto price = input_integer("Цена, ₽", state.price, changed);
+        const auto quantity = input_integer("Остаток", state.quantity, changed);
+        if (changed) state.clear_feedback();
+        ImGui::BeginDisabled(!id || !price || !quantity || !state.product_name[0]);
         if (ImGui::Button("Добавить товар", ImVec2(-1, 0))) gui_action(state, [&] {
-            auto product = Product::create(state.id, state.product_name, state.price, state.quantity);
+            auto product = Product::create(*id, state.product_name, *price, *quantity);
             if (!gui_accept(state, product, "Товар")) return;
             if (!gui_accept(state, state.catalog.add(std::move(*product)), "Добавление")) return;
-            state.invalidate_results();
+            state.catalog_changed();
             state.notice = "Товар добавлен";
-            if (state.id < INT_MAX) ++state.id;
+            state.id.step(1);
         });
+        ImGui::EndDisabled();
         ImGui::Spacing();
         ImGui::SeparatorText("Генерация");
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Записей", &state.count);
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Цена от", &state.min_price);
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Цена до", &state.max_price);
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Остаток от", &state.min_quantity);
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Остаток до", &state.max_quantity);
-        ImGui::SetNextItemWidth(180); ImGui::InputInt("Seed", &state.seed);
+        changed = false;
+        const auto count = input_integer("Записей", state.count, changed);
+        const auto min_price = input_integer("Цена от", state.min_price, changed);
+        const auto max_price = input_integer("Цена до", state.max_price, changed);
+        const bool valid_prices = min_price && max_price && *min_price <= *max_price;
+        if (min_price && max_price && !valid_prices) input_error("Цена «от» больше цены «до».");
+        const auto min_quantity = input_integer("Остаток от", state.min_quantity, changed);
+        const auto max_quantity = input_integer("Остаток до", state.max_quantity, changed);
+        const bool valid_quantities = min_quantity && max_quantity && *min_quantity <= *max_quantity;
+        if (min_quantity && max_quantity && !valid_quantities) input_error("Остаток «от» больше остатка «до».");
+        const auto seed = input_integer("Seed", state.seed, changed);
+        if (changed) state.clear_feedback();
         ImGui::TextDisabled("Генерация заменяет весь каталог.");
+        ImGui::BeginDisabled(!count || !valid_prices || !valid_quantities || !seed);
         if (ImGui::Button("Сгенерировать", ImVec2(-1, 0))) gui_action(state, [&] {
-            if (state.count < 0 || state.count > 5000 || state.seed < 0) {
-                state.error = "В интерактивной генерации допустимо 0–5000 записей и seed >= 0";
-                return;
-            }
-            const auto generated = state.catalog.generate({static_cast<std::size_t>(state.count), state.min_price, state.max_price,
-                                    state.min_quantity, state.max_quantity, static_cast<std::uint32_t>(state.seed)});
+            const auto generated = state.catalog.generate({static_cast<std::size_t>(*count), *min_price, *max_price,
+                                    *min_quantity, *max_quantity, static_cast<std::uint32_t>(*seed)});
             if (!gui_accept(state, generated, "Генерация")) return;
-            state.invalidate_results();
+            state.catalog_changed();
             state.notice = "Создан воспроизводимый набор товаров";
         });
+        ImGui::EndDisabled();
         ImGui::Spacing();
         ImGui::SeparatorText("Индексы");
         ImGui::BeginDisabled(state.catalog.size() > 5000);
         if (ImGui::Button("Построить индексы", ImVec2(-1, 0))) gui_action(state, [&] {
             state.catalog.rebuild_indexes();
+            state.index_rows.reset();
             state.comparisons.clear();
             state.notice = "Построены все 10 индексов";
         });
@@ -166,7 +263,7 @@ void catalog_tab(GuiState& state) {
         } else ImGui::TextDisabled("Времена построения неактуальны");
         if (ImGui::Button("Очистить каталог", ImVec2(-1, 0))) gui_action(state, [&] {
             state.catalog.clear();
-            state.invalidate_results();
+            state.catalog_changed();
             state.notice = "Каталог очищен";
         });
         ImGui::Spacing();
@@ -181,87 +278,117 @@ void catalog_tab(GuiState& state) {
             auto loaded = load_products(state.storage_path);
             if (!gui_accept(state, loaded, "Чтение файла")) return;
             if (!gui_accept(state, state.catalog.replace_products(std::move(*loaded)), "Каталог из файла")) return;
-            state.invalidate_results();
+            state.catalog_changed();
             state.notice = "Каталог загружен. Постройте индексы заново";
         });
         ImGui::EndChild();
         ImGui::TableNextColumn();
-        show_products(state.catalog, nullptr, std::max(100.0f, ImGui::GetContentRegionAvail().y - 8));
+        show_products(state, ProductTable::catalog);
         ImGui::EndTable();
     }
 }
 
-SearchQuery current_query(const GuiState& state) {
-    const auto field = static_cast<SearchField>(state.field);
-    QueryValue low = state.low;
-    QueryValue high = state.high;
-    if (field == SearchField::name) low = std::string(state.search_name);
-    if (field == SearchField::name_price) {
-        low = NamePrice{state.search_name, state.low};
-        high = NamePrice{state.search_name, state.high};
+void indexes_tab(GuiState& state) {
+    if (state.catalog.index_state() != IndexState::current) {
+        ImGui::TextDisabled(state.catalog.index_state() == IndexState::stale
+            ? "Каталог изменился. Перестройте индексы на вкладке «Каталог»."
+            : "Постройте индексы на вкладке «Каталог».");
+        return;
     }
-    return state.kind == 0 ? SearchQuery::exact(field, std::move(low)) : SearchQuery::range(field, std::move(low), std::move(high));
+    ImGui::SetNextItemWidth(270);
+    bool changed = ImGui::Combo("Тип индекса", &state.index_kind, "Дерево (BST)\0Отсортированный (Sorted)\0");
+    ImGui::SameLine(450);
+    ImGui::SetNextItemWidth(240);
+    changed |= ImGui::Combo("Атрибут", &state.index_field, field_names);
+    const auto kind = static_cast<IndexKind>(state.index_kind);
+    if (changed || !state.index_rows) {
+        auto rows = state.catalog.index_entries(static_cast<SearchField>(state.index_field), kind);
+        if (!gui_accept(state, rows, "Просмотр индекса")) return;
+        state.index_rows = std::move(*rows);
+    }
+    ImGui::TextDisabled("Позиции в каталоге отсчитываются от 0. %s", kind == IndexKind::tree
+        ? "«В узле» показывает число товаров с этим ключом."
+        : "Каждая запись связывает ключ с одной позицией.");
+    ImGui::PushID(state.index_kind);
+    ImGui::PushID(state.index_field);
+    show_products(state, ProductTable::index);
+    ImGui::PopID();
+    ImGui::PopID();
 }
 
-void query_controls(GuiState& state) {
+std::optional<SearchQuery> query_controls(GuiState& state) {
     bool changed = false;
     ImGui::SetNextItemWidth(240);
-    changed |= ImGui::Combo("Атрибут", &state.field, "ID\0Название\0Цена\0Количество\0Название + цена\0");
-    const bool allow_range = state.field >= 2;
+    changed |= ImGui::Combo("Атрибут", &state.field, field_names);
+    const auto field = static_cast<SearchField>(state.field);
+    const bool allow_range = field != SearchField::id && field != SearchField::name;
     if (!allow_range && state.kind != 0) { state.kind = 0; changed = true; }
     ImGui::SetNextItemWidth(240);
     if (allow_range) changed |= ImGui::Combo("Запрос", &state.kind, "Точный\0Диапазон [от, до]\0");
     else ImGui::TextDisabled("Для этого атрибута доступен точный поиск");
-    if (state.field == 1 || state.field == 4) {
+    const bool needs_name = field == SearchField::name || field == SearchField::name_price;
+    if (needs_name) {
         ImGui::SetNextItemWidth(320);
         changed |= ImGui::InputText("Название товара", state.search_name, sizeof(state.search_name));
+        if (!state.search_name[0]) input_error("Введите название товара.");
     }
-    if (state.field != 1) {
-        ImGui::SetNextItemWidth(240);
-        changed |= ImGui::InputInt(state.kind == 0 ? "Значение" : "От (включительно)", &state.low);
-        if (state.kind == 1) {
-            ImGui::SetNextItemWidth(240);
-            changed |= ImGui::InputInt("До (включительно)", &state.high);
-        }
+    std::optional<int> low, high;
+    if (field != SearchField::name) {
+        state.low.minimum = field == SearchField::id ? 1 : 0;
+        low = input_integer(state.kind == 0 ? "Значение" : "От (включительно)", state.low, changed, 240);
+        if (state.kind == 1) high = input_integer("До (включительно)", state.high, changed, 240);
     }
     if (changed) state.invalidate_results();
+    if (needs_name && !state.search_name[0]) return std::nullopt;
+    if (field == SearchField::name) return SearchQuery::exact(field, std::string(state.search_name));
+    if (!low || (state.kind == 1 && !high)) return std::nullopt;
+    if (high && *high < *low) {
+        input_error("Верхняя граница меньше нижней.");
+        return std::nullopt;
+    }
+    const auto key = [&](int value) -> QueryValue {
+        if (field == SearchField::name_price) return NamePrice{state.search_name, value};
+        return value;
+    };
+    return high ? SearchQuery::range(field, key(*low), key(*high)) : SearchQuery::exact(field, key(*low));
 }
 
-bool custom_ratio_controls(GuiState& state) {
-    ImGui::SetNextItemWidth(220);
-    bool changed = ImGui::InputInt("Пропорция: левая часть", &state.split_left);
-    ImGui::SetNextItemWidth(220);
-    changed |= ImGui::InputInt("Пропорция: правая часть", &state.split_right);
+std::optional<SplitPolicy> custom_ratio_controls(GuiState& state) {
+    bool changed = false;
+    const auto left = input_integer("Пропорция: левая часть", state.split_left, changed, 220);
+    const auto right = input_integer("Пропорция: правая часть", state.split_right, changed, 220);
     ImGui::TextDisabled("От 1 до 1000. Например, 2:3 — проверка на 40%% интервала.");
-    return changed;
+    if (changed) state.invalidate_results();
+    if (!left || !right) return std::nullopt;
+    return SplitPolicy{SplitMode::custom, *left, *right};
 }
 
 void search_tab(GuiState& state) {
     ImGui::SeparatorText("Параметры запроса");
-    query_controls(state);
+    const auto query = query_controls(state);
+    std::optional<SplitPolicy> policy = SplitPolicy{};
     ImGui::SetNextItemWidth(240);
     if (ImGui::Combo("Алгоритм", &state.algorithm, "Linear\0Tree (BST)\0Binary\0")) state.invalidate_results();
     if (state.algorithm == 2) {
-        ImGui::SetNextItemWidth(240);
+        ImGui::SetNextItemWidth(300);
         if (ImGui::Combo("Деление", &state.split_mode, "Пополам\0Золотое сечение\0Пользовательская пропорция\0")) state.invalidate_results();
-        if (state.split_mode == 2 && custom_ratio_controls(state)) state.invalidate_results();
+        policy->mode = static_cast<SplitMode>(state.split_mode);
+        if (policy->mode == SplitMode::custom) policy = custom_ratio_controls(state);
     }
     if (ImGui::Checkbox("Сверить с линейным поиском", &state.verify)) state.invalidate_results();
     const bool available = state.algorithm == 0 || state.catalog.index_state() == IndexState::current;
-    ImGui::BeginDisabled(!available);
+    ImGui::BeginDisabled(!available || !query || !policy);
     if (ImGui::Button("Найти", ImVec2(180, 36))) gui_action(state, [&] {
         state.searched = false;
         state.result = {};
         state.verified.reset();
-        const auto query = current_query(state);
-        const SplitPolicy policy{static_cast<SplitMode>(state.split_mode), state.split_left, state.split_right};
         const auto start = std::chrono::steady_clock::now();
-        auto result = state.catalog.search(query, static_cast<SearchAlgorithm>(state.algorithm), policy);
+        auto result = state.catalog.search(*query, static_cast<SearchAlgorithm>(state.algorithm), *policy);
         const auto finish = std::chrono::steady_clock::now();
         if (!gui_accept(state, result, "Поиск")) return;
         state.search_us = std::chrono::duration<double, std::micro>(finish - start).count();
         if (state.verify) {
-            const auto reference = state.catalog.search(query, SearchAlgorithm::linear);
+            const auto reference = state.catalog.search(*query, SearchAlgorithm::linear);
             if (!gui_accept(state, reference, "Проверка")) return;
             state.verified = same_positions(*result, *reference);
             if (!*state.verified) state.error = "Результат не совпал с линейным эталоном";
@@ -276,25 +403,25 @@ void search_tab(GuiState& state) {
         const char* verification = !state.verified ? "не выполнялась" : *state.verified ? "совпало" : "НЕ СОВПАЛО";
         ImGui::Text("Совпадений: %zu  |  Время: %.3f мкс  |  Проверка: %s", state.result.positions.size(), state.search_us, verification);
         ImGui::TextDisabled("Одиночное время ориентировочное. Для измерения серий используйте «Сравнение».");
-        show_products(state.catalog, &state.result, std::max(100.0f, ImGui::GetContentRegionAvail().y - 6));
+        show_products(state, ProductTable::result);
     } else ImGui::TextDisabled("Введите запрос и нажмите «Найти».");
 }
 
 void comparison_tab(GuiState& state) {
     ImGui::SeparatorText("Один запрос · пять конфигураций");
-    query_controls(state);
-    if (custom_ratio_controls(state)) state.invalidate_results();
+    const auto query = query_controls(state);
+    const auto policy = custom_ratio_controls(state);
+    constexpr auto slider_flags = ImGuiSliderFlags_NoInput | ImGuiSliderFlags_AlwaysClamp;
     ImGui::SetNextItemWidth(240);
-    if (ImGui::SliderInt("Запросов в серии", &state.batch, 8, 128)) state.comparisons.clear();
+    if (ImGui::SliderInt("Запросов в серии", &state.batch, 8, 128, "%d", slider_flags)) state.comparisons.clear();
     ImGui::SetNextItemWidth(240);
-    if (ImGui::SliderInt("Повторений", &state.repetitions, 3, 11)) state.comparisons.clear();
+    if (ImGui::SliderInt("Повторений", &state.repetitions, 3, 11, "%d", slider_flags)) state.comparisons.clear();
     ImGui::TextWrapped("Сравнение использует текущий каталог и одинаковый запрос. Поиск: медиана серий, нс/запрос. Построение: последнее перестроение всех пяти индексов, мс.");
     const bool available = state.catalog.index_state() == IndexState::current && state.catalog.size() <= 5000;
-    ImGui::BeginDisabled(!available);
+    ImGui::BeginDisabled(!available || !query || !policy);
     if (ImGui::Button("Сравнить алгоритмы", ImVec2(240, 36))) gui_action(state, [&] {
         state.comparisons.clear();
-        auto measurements = compare_catalog(state.catalog, current_query(state), static_cast<std::size_t>(state.batch), state.repetitions,
-                                            {SplitMode::custom, state.split_left, state.split_right});
+        auto measurements = compare_catalog(state.catalog, *query, static_cast<std::size_t>(state.batch), state.repetitions, *policy);
         if (!gui_accept(state, measurements, "Сравнение")) return;
         state.comparisons = std::move(*measurements);
         state.notice = "Все пять конфигураций совпали с линейным эталоном";
@@ -349,6 +476,7 @@ void draw_gui(GuiState& state) {
     else ImGui::TextDisabled("Linear · BST · Binary Half / Golden / Custom");
     if (ImGui::BeginTabBar("main_tabs")) {
         if (ImGui::BeginTabItem("Каталог")) { catalog_tab(state); ImGui::EndTabItem(); }
+        if (ImGui::BeginTabItem("Индексы")) { indexes_tab(state); ImGui::EndTabItem(); }
         if (ImGui::BeginTabItem("Поиск")) { search_tab(state); ImGui::EndTabItem(); }
         if (ImGui::BeginTabItem("Сравнение")) { comparison_tab(state); ImGui::EndTabItem(); }
         ImGui::EndTabBar();

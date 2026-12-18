@@ -1,5 +1,6 @@
 #include <lab2/heap_sort.hpp>
 #include "lab2/experiments.hpp"
+#include "lab2/gui_integer.hpp"
 #include <gtest/gtest.h>
 
 #include <algorithm>
@@ -22,6 +23,41 @@ void expect_all(const ProductCatalog& catalog, const SearchQuery& query,
 
 Product make_product(int id, std::string name, int price, int quantity) {
     return Product::create(id, std::move(name), price, quantity).value();
+}
+
+TEST(GuiInteger, RejectsPartialNegativeAndOverflowingInput) {
+    GuiInteger field{"0"};
+    EXPECT_EQ(field.value(), 0);
+    for (const auto* text : {"", "-", "-1", "1.5", "12abc", "1+2", "2147483648", "4294967296", "4294967297"}) {
+        field.text = text;
+        EXPECT_FALSE(field.value()) << text;
+        EXPECT_FALSE(field.step(1));
+        EXPECT_EQ(field.text, text);
+    }
+    field.text.assign(1000, '9');
+    EXPECT_FALSE(field.value());
+    field.text = std::to_string(INT_MAX - 1);
+    EXPECT_TRUE(field.step(100));
+    EXPECT_EQ(field.value(), INT_MAX);
+    EXPECT_FALSE(field.step(1));
+}
+
+TEST(GuiInteger, RespectsFieldBoundsAndAllowsCorrection) {
+    GuiInteger count{"5001", 0, 5000};
+    EXPECT_FALSE(count.value());
+    count.text = "5000";
+    EXPECT_EQ(count.value(), 5000);
+    EXPECT_FALSE(count.step(1));
+    GuiInteger ratio{"0", 1, 1000};
+    EXPECT_FALSE(ratio.value());
+    ratio.text = "2";
+    EXPECT_TRUE(ratio.step(-100));
+    EXPECT_EQ(ratio.value(), 1);
+    EXPECT_FALSE(ratio.step(-1));
+    ratio.text = "1001";
+    EXPECT_FALSE(ratio.value());
+    ratio.text = "1000";
+    EXPECT_EQ(ratio.value(), 1000);
 }
 
 TEST(Product, FactoryValidationAndGetters) {
@@ -73,6 +109,58 @@ TEST(ProductCatalog, IndexLifecycle) {
     catalog.clear();
     EXPECT_EQ(catalog.size(), 0u);
     EXPECT_EQ(catalog.index_state(), IndexState::not_built);
+}
+
+TEST(ProductCatalog, ViewAllIndexesInKeyAndPositionOrder) {
+    ProductCatalog catalog;
+    ASSERT_TRUE(catalog.replace_products({make_product(40, "B", 100, 0), make_product(10, "A", 200, 2),
+                                          make_product(30, "A", 100, 5), make_product(20, "A", 100, 3)}));
+    const auto original = catalog.products();
+    catalog.rebuild_indexes();
+    const auto check = [&](SearchField field, const std::vector<std::size_t>& positions, const std::vector<QueryValue>& keys) {
+        for (const auto kind : {IndexKind::tree, IndexKind::sorted}) {
+            const auto rows = catalog.index_entries(field, kind);
+            ASSERT_TRUE(rows);
+            ASSERT_EQ(rows->size(), positions.size());
+            for (std::size_t i = 0; i < rows->size(); ++i) {
+                const auto& row = (*rows)[i];
+                EXPECT_EQ(row.position, positions[i]);
+                EXPECT_EQ(row.key, keys[i]);
+                const auto count = static_cast<std::size_t>(std::count(keys.begin(), keys.end(), keys[i]));
+                EXPECT_EQ(row.group_size, kind == IndexKind::tree ? count : 1u);
+            }
+        }
+    };
+    check(SearchField::id, {1, 3, 2, 0}, {10, 20, 30, 40});
+    check(SearchField::name, {1, 2, 3, 0}, {"A", "A", "A", "B"});
+    check(SearchField::price, {0, 2, 3, 1}, {100, 100, 100, 200});
+    check(SearchField::quantity, {0, 1, 3, 2}, {0, 2, 3, 5});
+    check(SearchField::name_price, {2, 3, 1, 0}, {NamePrice{"A", 100}, NamePrice{"A", 100},
+                                                  NamePrice{"A", 200}, NamePrice{"B", 100}});
+    for (std::size_t i = 0; i < original.size(); ++i) EXPECT_EQ(catalog.products()[i], original[i]);
+}
+
+TEST(ProductCatalog, IndexViewRequiresCurrentIndexesAndOwnsItsRows) {
+    ProductCatalog catalog;
+    for (const auto kind : {IndexKind::tree, IndexKind::sorted}) {
+        catalog.clear();
+        const auto view = [&] { return catalog.index_entries(SearchField::price, kind); };
+        EXPECT_EQ(view().error().code, CatalogErrors::indexes_not_built.code);
+        catalog.rebuild_indexes();
+        ASSERT_TRUE(view().value().empty());
+        ASSERT_TRUE(catalog.add(make_product(1, "A", 30, 1)));
+        EXPECT_EQ(view().error().code, CatalogErrors::indexes_stale.code);
+        catalog.rebuild_indexes();
+        const auto rows = view().value();
+        ASSERT_EQ(rows.size(), 1u);
+        ASSERT_TRUE(catalog.add(make_product(2, "B", 20, 2)));
+        EXPECT_EQ(view().error().code, CatalogErrors::indexes_stale.code);
+        catalog.rebuild_indexes();
+        EXPECT_EQ(view().value()[0].position, 1u);
+        EXPECT_EQ(std::get<int>(rows[0].key), 30);
+        EXPECT_FALSE(catalog.index_entries(static_cast<SearchField>(99), kind));
+        EXPECT_FALSE(catalog.index_entries(SearchField::price, static_cast<IndexKind>(99)));
+    }
 }
 
 TEST(ProductCatalog, AllEightQueryForms) {

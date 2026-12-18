@@ -224,3 +224,31 @@ CatalogResult<IndexStatistics> ProductCatalog::index_statistics(SearchField fiel
     }
     return std::unexpected(CatalogErrors::invalid_query);
 }
+
+CatalogResult<DynamicArray<IndexEntry>> ProductCatalog::index_entries(SearchField field, IndexKind kind) const {
+    if (index_state() == IndexState::not_built) return std::unexpected(CatalogErrors::indexes_not_built);
+    if (index_state() == IndexState::stale) return std::unexpected(CatalogErrors::indexes_stale);
+    if (kind != IndexKind::tree && kind != IndexKind::sorted) return std::unexpected(CatalogErrors::invalid_query);
+
+    const auto collect = [&](const auto& indexes) {
+        DynamicArray<IndexEntry> rows(products_.size());
+        if (kind == IndexKind::tree) {
+            for (const auto& node : indexes.tree.entries()) {
+                for (const auto position : node.value)
+                    rows.push_back({node.key, position, node.value.size()});
+            }
+        } else {
+            for (const auto& entry : indexes.sorted.entries())
+                rows.push_back({entry.key, entry.value});
+        }
+        return rows;
+    };
+    switch (field) {
+    case SearchField::id: return collect(indexes_->id);
+    case SearchField::name: return collect(indexes_->name);
+    case SearchField::price: return collect(indexes_->price);
+    case SearchField::quantity: return collect(indexes_->quantity);
+    case SearchField::name_price: return collect(indexes_->name_price);
+    }
+    return std::unexpected(CatalogErrors::invalid_query);
+}

@@ -30,6 +30,14 @@ struct IndexStatistics {
     std::optional<std::size_t> tree_height;
 };
 
+enum class IndexKind { tree, sorted };
+
+struct IndexEntry {
+    QueryValue key;
+    std::size_t position{};
+    std::size_t group_size = 1;
+};
+
 class ProductCatalog {
     struct Indexes;
     DynamicArray<Product> products_;
@@ -53,6 +61,7 @@ public:
     [[nodiscard]] CatalogResult<SearchResult> search(const SearchQuery& query, SearchAlgorithm algorithm,
                                                     const SplitPolicy& policy = {}) const;
     [[nodiscard]] CatalogResult<IndexStatistics> index_statistics(SearchField field) const;
+    [[nodiscard]] CatalogResult<DynamicArray<IndexEntry>> index_entries(SearchField field, IndexKind kind) const;
     IndexState index_state() const noexcept;
     const IndexBuildTimes& build_times() const noexcept { return build_times_; }
     const DynamicArray<Product>& products() const noexcept { return products_; }

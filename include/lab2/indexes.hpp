@@ -65,6 +65,8 @@ public:
         }
         return result;
     }
+    [[nodiscard]] auto entries() const & { return tree_.values(TraversalOrder::left_root_right); }
+    auto entries() const && = delete;
     void clear() noexcept { tree_.clear(); }
     std::size_t unique_keys() const noexcept { return tree_.size(); }
     
@@ -153,6 +155,8 @@ public:
             search_upper_bound(entries_, high, policy, entry_comp())
         );
     }
+    [[nodiscard]] const SortedSequence<Record>& entries() const & { return entries_; }
+    const SortedSequence<Record>& entries() const && = delete;
     void clear() { entries_.clear(); }
     std::size_t size() const noexcept { return entries_.size(); }
 };
