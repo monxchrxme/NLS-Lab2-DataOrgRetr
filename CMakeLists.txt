@@ -15,7 +15,7 @@ set(TREE_LAB_BUILD_TESTS OFF CACHE BOOL "" FORCE)
 set(TREE_LAB_BUILD_BENCHMARKS OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(lab1
     GIT_REPOSITORY https://github.com/monxchrxme/NLS-Lab1-BinSearchTree.git
-    GIT_TAG 581ee457124e348518aa6f926b8545d28558e5a1)
+    GIT_TAG 2e752f768052365d9051eeeeb55b7e1821cd01f0)
 FetchContent_MakeAvailable(lab1)
 
 function(lab2_configure target)
