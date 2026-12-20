@@ -392,7 +392,7 @@ TEST(Indexes, HeightIndependentResultsCopiesAndFailedBuild) {
     EXPECT_EQ(tree.exact(2).size(), 2u);
     EXPECT_EQ(sorted.exact(2).size(), 2u);
     tree.build(DynamicArray<int>{1, 2, 3, 4}, identity);
-    EXPECT_EQ(tree.height(), 3u);
+    EXPECT_EQ(tree.height(), 2u);
     tree.build(DynamicArray<int>{8}, identity);
     EXPECT_EQ(tree.height(), 0u);
 }

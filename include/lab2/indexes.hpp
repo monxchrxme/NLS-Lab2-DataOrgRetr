@@ -38,6 +38,7 @@ public:
                 assert(inserted);
             }
         }
+        next.rebalance();
         tree_.swap(next);
     }
 

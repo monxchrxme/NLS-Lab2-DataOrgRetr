@@ -15,8 +15,22 @@ set(TREE_LAB_BUILD_TESTS OFF CACHE BOOL "" FORCE)
 set(TREE_LAB_BUILD_BENCHMARKS OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(lab1
     GIT_REPOSITORY https://github.com/monxchrxme/NLS-Lab1-BinSearchTree.git
-    GIT_TAG 2e752f768052365d9051eeeeb55b7e1821cd01f0)
+    GIT_TAG origin/main
+    GIT_REMOTE_UPDATE_STRATEGY CHECKOUT)
 FetchContent_MakeAvailable(lab1)
+
+# FetchContent updates at configure time. Also refresh the headers on incremental builds.
+if(NOT FETCHCONTENT_SOURCE_DIR_LAB1 AND NOT FETCHCONTENT_FULLY_DISCONNECTED
+        AND NOT FETCHCONTENT_UPDATES_DISCONNECTED AND NOT FETCHCONTENT_UPDATES_DISCONNECTED_LAB1)
+    find_package(Git REQUIRED)
+    add_custom_target(update_lab1
+        COMMAND Git::Git --git-dir=.git fetch --quiet origin refs/heads/main
+        COMMAND Git::Git --git-dir=.git checkout --quiet --detach FETCH_HEAD
+        WORKING_DIRECTORY "${lab1_SOURCE_DIR}"
+        COMMENT "Updating BST from origin/main"
+        VERBATIM)
+    add_dependencies(tree_lab update_lab1)
+endif()
 
 function(lab2_configure target)
     if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
