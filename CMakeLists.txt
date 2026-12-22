@@ -91,7 +91,7 @@ if(LAB2_BUILD_TESTS)
         GIT_REPOSITORY https://github.com/google/googletest.git
         GIT_TAG 52eb8108c5bdec04579160ae17225d66034bd723)
     FetchContent_MakeAvailable(googletest)
-    add_executable(lab2_tests tests/containers_test.cpp tests/catalog_test.cpp tests/experiments_test.cpp tests/storage_test.cpp)
+    add_executable(lab2_tests tests/containers_test.cpp tests/catalog_test.cpp tests/generic_catalog_test.cpp tests/experiments_test.cpp tests/storage_test.cpp)
     target_link_libraries(lab2_tests PRIVATE lab2_core GTest::gtest_main)
     lab2_configure(lab2_tests)
     include(GoogleTest)

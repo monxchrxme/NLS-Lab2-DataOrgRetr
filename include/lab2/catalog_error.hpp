@@ -18,6 +18,8 @@ struct CatalogErrors {
     static constexpr CatalogError indexes_stale{7, "Indexes are stale; rebuild required"};
     static constexpr CatalogError invalid_split{8, "Split ratio components must be between 1 and 1000"};
     static constexpr CatalogError invalid_generation{9, "Invalid generation parameters"};
+    static constexpr CatalogError duplicate_field{10, "Field already registered"};
+    static constexpr CatalogError invalid_field{11, "Invalid field extractor or comparator"};
 };
 
 template <typename T>

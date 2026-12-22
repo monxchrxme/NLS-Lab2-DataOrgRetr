@@ -322,3 +322,36 @@ TEST(SearchResult, ComparisonDetectsWrongAndRepeatedPositions) {
     EXPECT_FALSE(same_positions({{0, 2}}, {{0, 2, 2}}));
     EXPECT_FALSE(same_positions({{0, 2}}, {{0, 3}}));
 }
+
+TEST(ProductCatalog, StandaloneValidationAndErrorPriority) {
+    ProductCatalog catalog;
+    EXPECT_FALSE(SearchQuery{}.validate());
+    for (const auto& query : {SearchQuery::exact(SearchField::id, 0),
+                              SearchQuery::exact(SearchField::name, 15),
+                              SearchQuery::range(SearchField::price, 6, 2),
+                              SearchQuery::range(SearchField::name_price, NamePrice{"A", 0}, NamePrice{"B", 2})}) {
+        const auto error = query.validate();
+        ASSERT_TRUE(error);
+        EXPECT_EQ(catalog.search(query, SearchAlgorithm::tree).error().code, error->code);
+        EXPECT_EQ(catalog.search(query, SearchAlgorithm::binary, {SplitMode::custom, 0, 0}).error().code, error->code);
+    }
+}
+
+TEST(ProductCatalog, TransferKeepsIndexesAndAllowsReusingSource) {
+    ProductCatalog source;
+    ASSERT_TRUE(source.add(make_product(9, "Мышь", 20, 1)));
+    source.rebuild_indexes();
+    ProductCatalog destination(std::move(source));
+    const auto query = SearchQuery::exact(SearchField::id, 9);
+    expect_all(destination, query, {0});
+    EXPECT_EQ(source.index_state(), IndexState::not_built);
+    EXPECT_TRUE(source.search(query, SearchAlgorithm::linear).value().positions.empty());
+    ASSERT_TRUE(source.add(make_product(9, "Кабель", 50, 0)));
+    source.rebuild_indexes();
+    expect_all(source, query, {0});
+    destination = std::move(source);
+    EXPECT_EQ(destination.products()[0].name(), "Кабель");
+    ASSERT_TRUE(source.generate({5}));
+    source.rebuild_indexes();
+    EXPECT_EQ(source.index_statistics(SearchField::id).value().unique_keys, 5u);
+}

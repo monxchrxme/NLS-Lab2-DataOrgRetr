@@ -1,15 +1,11 @@
 #pragma once
 
-#include "indexes.hpp"  // IWYU pragma: keep
-#include "product.hpp"
-#include "search_query.hpp"
+#include "catalog.hpp"
+#include "product_schema.hpp"
 
 #include <cstdint>
-#include <memory>
-#include <optional>
-#include <string>       // IWYU pragma: keep
-#include <utility>      // IWYU pragma: keep
-#include <variant>      // IWYU pragma: keep
+
+using IndexEntry = BasicIndexEntry<ProductSchema>;
 
 struct GenerationOptions {
     std::size_t count = 1000;
@@ -20,50 +16,38 @@ struct GenerationOptions {
     std::uint32_t seed = 42;
 };
 
-struct IndexBuildTimes {
-    double tree_ms = 0;
-    double sorted_ms = 0;
-};
-
-struct IndexStatistics {
-    std::size_t unique_keys{};
-    std::optional<std::size_t> tree_height;
-};
-
-enum class IndexKind { tree, sorted };
-
-struct IndexEntry {
-    QueryValue key;
-    std::size_t position{};
-    std::size_t group_size = 1;
-};
-
 class ProductCatalog {
-    struct Indexes;
-    DynamicArray<Product> products_;
-    std::unique_ptr<Indexes> indexes_;
-    bool stale_ = false;
-    IndexBuildTimes build_times_;
+    Catalog<ProductSchema> catalog_;
+    static Catalog<ProductSchema> make_catalog();
+    Catalog<ProductSchema>& writable_catalog();
 
 public:
     ProductCatalog();
-    ~ProductCatalog();
     ProductCatalog(const ProductCatalog&) = delete;
     ProductCatalog& operator=(const ProductCatalog&) = delete;
-    ProductCatalog(ProductCatalog&&) noexcept;
-    ProductCatalog& operator=(ProductCatalog&&) noexcept;
+    ProductCatalog(ProductCatalog&&) noexcept = default;
+    ProductCatalog& operator=(ProductCatalog&&) noexcept = default;
 
     [[nodiscard]] CatalogResult<void> add(Product product);
     [[nodiscard]] CatalogResult<void> replace_products(DynamicArray<Product> products);
     [[nodiscard]] CatalogResult<void> generate(const GenerationOptions& options);
-    void clear();
-    IndexBuildTimes rebuild_indexes();
+    void clear() { catalog_.clear(); }
+    IndexBuildTimes rebuild_indexes() { return writable_catalog().rebuild_indexes(); }
     [[nodiscard]] CatalogResult<SearchResult> search(const SearchQuery& query, SearchAlgorithm algorithm,
-                                                    const SplitPolicy& policy = {}) const;
-    [[nodiscard]] CatalogResult<IndexStatistics> index_statistics(SearchField field) const;
-    [[nodiscard]] CatalogResult<DynamicArray<IndexEntry>> index_entries(SearchField field, IndexKind kind) const;
-    IndexState index_state() const noexcept;
-    const IndexBuildTimes& build_times() const noexcept { return build_times_; }
-    const DynamicArray<Product>& products() const noexcept { return products_; }
-    std::size_t size() const noexcept { return products_.size(); }
+                                                    const SplitPolicy& policy = {}) const {
+        if (catalog_.field_count() == 0) 
+            return make_catalog().search(query, algorithm, policy);
+        
+        return catalog_.search(query, algorithm, policy);
+    }
+    [[nodiscard]] CatalogResult<IndexStatistics> index_statistics(SearchField field) const {
+        return catalog_.index_statistics(field);
+    }
+    [[nodiscard]] CatalogResult<DynamicArray<IndexEntry>> index_entries(SearchField field, IndexKind kind) const {
+        return catalog_.index_entries(field, kind);
+    }
+    IndexState index_state() const noexcept { return catalog_.index_state(); }
+    const IndexBuildTimes& build_times() const noexcept { return catalog_.build_times(); }
+    const DynamicArray<Product>& products() const noexcept { return catalog_.records(); }
+    std::size_t size() const noexcept { return catalog_.size(); }
 };
